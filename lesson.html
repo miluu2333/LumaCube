@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>光格 · 魔方教室</title>
+<link rel="stylesheet" href="lesson.css">
+<main>
+<header><h1>光格 <span>魔方教室</span></h1><div id="connection">离线练习</div><a id="old" href="/monitor" hidden>实时状态</a></header>
+<div class="toolbar">
+<select id="level" aria-label="练习难度"><option value="1">认识方向 · 1 步</option><option value="3" selected>入门 · 3 步</option><option value="6">基础 · 6 步</option><option value="12">进阶 · 12 步</option><option value="20">挑战 · 20 步</option></select>
+<button id="demo">自动演示</button><button id="start" class="primary">跟着练</button>
+<button id="current" hidden>讲解当前局</button>
+</div>
+<div class="pair">
+<section><div class="label">老师示范 <span id="progress"></span></div><div class="stage" id="teacher"></div>
+<div class="controls"><button id="back">上一步</button><button id="pause">播放</button><button id="forward">下一步</button><button id="repeat">重播这步</button></div>
+</section>
+<section><div class="label" id="studentTitle">我的魔方 <span id="counter"></span></div><div class="stage" id="student"></div>
+<div id="views" class="controls"></div>
+</section>
+</div>
+<section class="instruction">
+<div><strong id="tip" aria-live="polite"></strong><p id="explain"></p></div>
+<div id="route"></div>
+<button id="replan" hidden>从当前颜色重新规划</button>
+</section>
+<p id="help">拖动右边的魔方切换观察面。正对目标面，左键顺时针，右键逆时针。</p>
+</main>
+<script src="turns.js"></script>
+<script src="min2phase.js"></script>
+<script src="board.js"></script>
+<script src="connect.js"></script>
+<script src="lesson.js"></script>
+</html>

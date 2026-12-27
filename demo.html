@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>光格 · 电子魔方</title>
+<link rel="stylesheet" href="studio.css">
+<main>
+<section>
+<h1>光格 · 电子魔方</h1>
+<p>拖动切换操作面，左键顺时针，右键逆时针。</p>
+<div id="stage"><div id="net"></div></div>
+<nav id="views" aria-label="观察方向"></nav>
+</section>
+<section>
+<p id="link" aria-live="polite">离线试玩</p>
+<select id="level" aria-label="练习难度"><option value="3">入门 · 3 步</option><option value="6">初级 · 6 步</option><option value="12">进阶 · 12 步</option><option value="20">挑战 · 20 步</option></select>
+<p id="tip" aria-live="polite"></p><div id="route" hidden></div><p id="status"></p>
+<div class="actions"><button id="start" class="primary">打乱并开始练习</button><button id="auto">演示一步</button><button id="undo">撤销一步</button><button id="guide">隐藏提示</button><button id="reset">复位</button></div>
+<button id="screenGuide" hidden>屏幕指导</button>
+<button id="look" hidden>看提示面</button>
+<p id="help">四条边各显示相邻面的 3 格颜色。按键后，12 格沿边缘滚动。</p>
+</section></main>
+<script src="turns.js"></script>
+<script src="camera.js"></script>
+<script src="min2phase.js"></script>
+<script src="solver.js"></script>
+<script src="demo.js"></script>
+</html>

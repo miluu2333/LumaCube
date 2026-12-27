@@ -1,0 +1,13 @@
+* text=auto
+*.epcb2 -text
+*.esch2 -text
+*.ecfg -text
+*.evar -text
+*.eprj3 -text
+*.FCStd binary
+*.3mf binary
+*.step -text -diff
+*.stl binary
+*.bin binary
+*.png binary
+*.hex -text -diff
